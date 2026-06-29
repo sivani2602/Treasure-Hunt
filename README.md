@@ -1,6 +1,8 @@
 **Treasure Hunt using Reinforcement Learning**
 
-Project Overview - This project implements a Treasure Hunt game using the Q-Learning Reinforcement Learning algorithm. An intelligent agent learns the optimal path to reach the treasure while avoiding obstacles through trial-and-error interactions with the environment. The project also includes an interactive Streamlit web application where users can customize the environment, train the agent, and visualize the agent's movement toward the treasure in real time.
+**Project Overview **
+    
+      This project implements a Treasure Hunt game using the Q-Learning Reinforcement Learning algorithm. An intelligent agent learns the optimal path to reach the treasure while avoiding obstacles through trial-and-error interactions with the environment. The project also includes an interactive Streamlit web application where users can customize the environment, train the agent, and visualize the agent's movement toward the treasure in real time.
 
 **Objectives**
 
