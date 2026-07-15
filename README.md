@@ -4,11 +4,11 @@ This project implements a Treasure Hunt game using the Q-Learning Reinforcement 
 
 **Objectives**
 
-1.Implement the Q-Learning algorithm.
-2.Create a customizable Treasure Hunt environment.
-3.Train an intelligent agent to find the optimal path.
-4.Visualize the agent's movement using Streamlit.
-5.Demonstrate Reinforcement Learning concepts through an interactive application.
+1. Implement the Q-Learning algorithm.
+2. Create a customizable Treasure Hunt environment.
+3. Train an intelligent agent to find the optimal path.
+4. Visualize the agent's movement using Streamlit.
+5. Demonstrate Reinforcement Learning concepts through an interactive application.
 
 **Features**
 
@@ -33,7 +33,6 @@ This project implements a Treasure Hunt game using the Q-Learning Reinforcement 
  **Project Structure**
 
 Treasure-Hunt/
-│
 ├── app.py
 ├── Treasure_Hunt.ipynb
 ├── README.md
